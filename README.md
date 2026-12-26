@@ -3,7 +3,7 @@ E-commerce restaurant website with a custom admin dashboard to change colors, ed
 
 ## Screenshots
 
-<img width="1966" height="11426" alt="projectpreview" src="https://github.com/user-attachments/assets/4d162369-1fa5-4f8a-b6cb-bd1560870ac8" />
+<img width="3966" height="11426" alt="projectpreview" src="https://github.com/user-attachments/assets/4d162369-1fa5-4f8a-b6cb-bd1560870ac8" />
 
 
 
